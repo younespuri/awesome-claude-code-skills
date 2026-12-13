@@ -99,6 +99,7 @@ Skills that handle the day-to-day of writing and shipping code.
 
 - `draft-content` &mdash; blog posts, social, email, press copy.
 - `brand-review` &mdash; brand voice and consistency pass.
+- [Lead Scorer Outreach](https://github.com/nymphar-ai/lead-scorer-plugin) &mdash; B2B monitoring, LinkedIn content, prospect scoring, and deal tracking from Claude Code.
 - `ux-copy` &mdash; microcopy, errors, empty states.
 
 ## Research & Analysis
