@@ -117,6 +117,7 @@ MCP servers aren't skills, but they're what most non-trivial skills reach for. A
 - [Postgres MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/postgres) &mdash; reference server.
 - [Puppeteer MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer) &mdash; browser automation.
 - [Filesystem MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) &mdash; reference server.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) &mdash; self-hosted team memory for Claude Code; flags saved lessons when the code they name changes.
 
 > For an exhaustive list, see the official [MCP Registry](https://github.com/modelcontextprotocol/servers). Only noteworthy ones live here.
 
